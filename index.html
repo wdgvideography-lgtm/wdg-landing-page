@@ -288,6 +288,20 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')closeLb();})
     .pc-wide{grid-column:span 3;background:var(--card);padding:36px 40px;display:grid;grid-template-columns:1fr auto;align-items:center;gap:36px}
     .pc-wide-r{display:flex;align-items:center;gap:28px;flex-wrap:wrap}
 
+    #real-work{padding:90px 60px 80px;max-width:1500px;margin:0 auto}
+    .rw-kick{font-size:.62rem;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin:0 0 14px}
+    .rw-head h2{font-family:var(--serif);font-weight:300;font-size:clamp(2.2rem,5vw,4.2rem);line-height:1.02;margin:0 0 40px}
+    .rw-head h2 em{color:var(--gold)}
+    .rw-row{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px}
+    .rw-card{display:flex;flex-direction:column;gap:6px;color:var(--w);text-decoration:none;margin:0}
+    .rw-card img,.rw-card video{width:100%;height:auto;aspect-ratio:585/1266;object-fit:cover;object-position:top;border-radius:22px;border:1px solid var(--line2);background:var(--card);transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+    .rw-card:hover img,.rw-card:hover video{transform:translateY(-6px)}
+    .rw-name{font-family:var(--serif);font-size:1.35rem;margin-top:10px}
+    .rw-res{font-size:.78rem;color:var(--sg);line-height:1.45}
+    .rw-res::before{content:"\2713  ";color:var(--gold)}
+    .rw-film figcaption{display:flex;flex-direction:column;gap:6px}
+    .rw-cta{margin-top:36px;display:inline-flex}
+    @media(max-width:900px){#real-work{padding:70px 22px 60px}.rw-row{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:62%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}.rw-card{scroll-snap-align:start}}
     /* TESTIMONIALS */
     #testimonials{padding:0 60px 110px;max-width:1500px;margin:0 auto}
     .tst-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);margin-top:52px}
@@ -540,6 +554,37 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')closeLb();})
   </div>
   <ul class="h-proof" aria-label="Why book with WDG"><li>Websites from £800</li><li>Free strategy call, no obligation</li><li>No VAT to add</li></ul>
   <div class="h-scroll"><span>Scroll</span><div class="h-scroll-l"></div></div>
+</section>
+
+<!-- REAL WORK: live sites and real footage (added 3 Dec 2026) -->
+<section id="real-work" aria-labelledby="rw-h">
+  <div class="rw-head">
+    <p class="rw-kick">Real work, live now</p>
+    <h2 id="rw-h">Sites that take bookings.<br><em>Film that makes people hungry.</em></h2>
+  </div>
+  <div class="rw-row">
+    <a class="rw-card" href="https://thelonghorn.uk" target="_blank" rel="noopener noreferrer">
+      <img src="assets/work/longhorn-site.webp" alt="The Longhorn Bar &amp; Grill website on a phone, built by WDG" loading="lazy" width="585" height="1266">
+      <span class="rw-name">The Longhorn</span><span class="rw-res">Tables booked online, confirmed in seconds</span>
+    </a>
+    <a class="rw-card" href="https://belair-estate.com" target="_blank" rel="noopener noreferrer">
+      <img src="assets/work/chateau-bel-air-site.webp" alt="Ch&acirc;teau Bel Air website on a phone, built by WDG" loading="lazy" width="585" height="1266">
+      <span class="rw-name">Ch&acirc;teau Bel Air</span><span class="rw-res">Guests choose their stay and enquire on the site</span>
+    </a>
+    <a class="rw-card" href="https://teddingtonstores.co.uk" target="_blank" rel="noopener noreferrer">
+      <img src="assets/work/teddingtons-site.webp" alt="Teddington&rsquo;s farm shop website on a phone, built by WDG" loading="lazy" width="585" height="1266">
+      <span class="rw-name">Teddington&rsquo;s</span><span class="rw-res">Butchery, food hall and hampers online</span>
+    </a>
+    <figure class="rw-card rw-film">
+      <video src="assets/work/longhorn-tomahawk.mp4" poster="assets/work/longhorn-tomahawk.jpg" muted loop playsinline autoplay preload="none" aria-label="Tomahawk steak searing over fire, filmed by WDG for The Longhorn"></video>
+      <figcaption><span class="rw-name">Filmed for The Longhorn</span><span class="rw-res">Food film for the site and social</span></figcaption>
+    </figure>
+    <figure class="rw-card rw-film">
+      <video src="assets/work/longhorn-flythrough.mp4" poster="assets/work/longhorn-flythrough.jpg" muted loop playsinline autoplay preload="none" aria-label="Drone fly-through of The Longhorn terrace, filmed by WDG"></video>
+      <figcaption><span class="rw-name">Drone fly-through</span><span class="rw-res">The Longhorn terrace, from the air</span></figcaption>
+    </figure>
+  </div>
+  <a href="#form-sec" class="btn-gold rw-cta"><span>Get the same for your business</span></a>
 </section>
 
 <!-- TICKER 1 -->
